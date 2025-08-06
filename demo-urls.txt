@@ -1,0 +1,27 @@
+# Demo URLs for Facebook Post Analyzer Testing
+
+## Valid Facebook Post URLs (for testing)
+https://www.facebook.com/example/posts/123456789012345
+https://www.facebook.com/testpage/posts/987654321098765
+https://www.facebook.com/demo.page/posts/456789123456789
+
+## Valid Facebook Photo URLs
+https://www.facebook.com/example/photos/a.123456789.123456.123456789/987654321012345
+https://www.facebook.com/photo.php?fbid=123456789012345&set=a.123456789.123456.123456789
+
+## Valid Facebook Video URLs
+https://www.facebook.com/example/videos/123456789012345
+https://www.facebook.com/watch/?v=123456789012345
+
+## Invalid URLs (for error testing)
+https://www.google.com/
+https://www.youtube.com/watch?v=123456
+https://facebook.com/invalid
+not-a-url-at-all
+
+## Instructions for Testing:
+1. Copy any valid URL from above
+2. Paste into the analyzer input field
+3. Click "Phân tích ngay" button
+4. Observe the realistic mock data results
+5. Try invalid URLs to test error handling
